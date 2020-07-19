@@ -1,3 +1,5 @@
++profit% per action instead of raw material
+
 +enable/disable recipes
 
 +time as a resource
