@@ -4,7 +4,7 @@
 
 +exporting/importing of recipe trees
 
-
++option to start the recipe tree expanded
 
 DONE:
 
